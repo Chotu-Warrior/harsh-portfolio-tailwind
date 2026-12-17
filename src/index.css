@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #f4f4f5;
+  background: #09090b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  --accent: #e36b6b;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #09090b; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea { font: inherit; }
+::selection { background: rgba(227, 107, 107, .35); color: white; }
+section { scroll-margin-top: 92px; }
+.font-display { font-family: "Space Grotesk", sans-serif; }
+.section-kicker { color: var(--accent); letter-spacing: .22em; text-transform: uppercase; font-size: .72rem; font-weight: 700; }
+.section-title { font-family: "Space Grotesk", sans-serif; font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.08; letter-spacing: -.045em; font-weight: 700; }
+.accent-text { color: var(--accent); }
+.glass { background: rgba(24, 24, 27, .72); border: 1px solid rgba(255,255,255,.09); backdrop-filter: blur(16px); }
+.soft-grid {
+  background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+.hero-glow { background: radial-gradient(circle, rgba(227,107,107,.17), transparent 68%); }
+.accent-border { border-color: rgba(227,107,107,.38); }
+.btn-primary { background: var(--accent); color: #18181b; transition: transform .2s ease, background .2s ease; }
+.btn-primary:hover { background: #f08a8a; transform: translateY(-2px); }
+.btn-outline { border: 1px solid rgba(255,255,255,.2); transition: border-color .2s ease, color .2s ease, transform .2s ease; }
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.card-hover { transition: transform .25s ease, border-color .25s ease, background .25s ease; }
+.card-hover:hover { transform: translateY(-5px); border-color: rgba(227,107,107,.42); background: rgba(39,39,42,.75); }
+.skill-track { height: 6px; border-radius: 99px; background: #27272a; overflow: hidden; }
+.skill-fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, #b74b4b, #f08a8a); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
